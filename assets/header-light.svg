@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" role="img" aria-label="Kashish, computer science student building backends, systems and machine learning projects">
+<style>.s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px}.r{animation:a .4s ease-out both}@keyframes a{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){.r{animation:none}}</style>
+<rect width="960" height="240" rx="14" fill="#e6f0ec"/>
+<g class="s"><text x="44" y="104" font-size="60" font-weight="800" letter-spacing="-1.5" fill="#17302a">Kashish</text>
+<text x="46" y="146" font-size="21" fill="#17302a">I build backends, systems and ML projects,</text>
+<text x="46" y="174" font-size="21" fill="#17302a">then measure how well they work.</text></g>
+<rect x="548" y="32" width="376" height="176" rx="10" fill="#ffffff" stroke="#c3d8d0"/>
+<g class="m"><g class="r" style="animation-delay:0.3s"><text x="574" y="78"><tspan fill="#5d746d">&gt; </tspan><tspan fill="#1f6f5c" font-weight="700">SET</tspan><tspan fill="#17302a"> name Kashish</tspan></text></g>
+<g class="r" style="animation-delay:0.75s"><text x="574" y="106"><tspan fill="#5d746d">&gt; </tspan><tspan fill="#1f6f5c" font-weight="700">SET</tspan><tspan fill="#17302a"> degree B.Tech CSE, 2028</tspan></text></g>
+<g class="r" style="animation-delay:1.2s"><text x="574" y="134"><tspan fill="#5d746d">&gt; </tspan><tspan fill="#1f6f5c" font-weight="700">SET</tspan><tspan fill="#17302a"> looking_for internship</tspan></text></g>
+<g class="r" style="animation-delay:1.6500000000000001s"><text x="574" y="162"><tspan fill="#5d746d">&gt; </tspan><tspan fill="#1f6f5c" font-weight="700">GET</tspan><tspan fill="#17302a"> looking_for</tspan></text></g>
+<g class="r" style="animation-delay:2.3s"><text x="574" y="190" fill="#9a4a12">VALUE internship</text></g>
+</g></svg>
