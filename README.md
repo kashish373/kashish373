@@ -56,3 +56,7 @@ A key-value server in C++20 with a thread pool, an LRU cache, key expiry and sav
 - **Also:** Git, pytest
 
 Right now I'm practising data structures and algorithms.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/kashish-kapoor-049413315/)
