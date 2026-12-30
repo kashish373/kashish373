@@ -50,7 +50,7 @@ A key-value server in C++20 with a thread pool, an LRU cache, key expiry and sav
 
 ## Tools I use
 
-- **Languages:** Python, C++, basic SQL and JavaScript
+- **Languages:** Python, basic SQL and JavaScript
 - **Backend:** FastAPI, SQLAlchemy, SQLite
 - **Machine learning:** Scikit-learn, Pandas, Streamlit
 - **Also:** Git, pytest
